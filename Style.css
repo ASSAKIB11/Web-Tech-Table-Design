@@ -1,0 +1,14 @@
+table, th, td {
+    border: 1px solid black;
+    border-collapse:collapse;
+    border-color: skyblue;
+}
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+caption{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: x-large;
+}
