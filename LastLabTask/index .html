@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Appointment Registration</title>
+    <link rel="stylesheet" href="style .css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Patient Appointment Registration</h2>
+
+        <form id="myForm">
+
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" placeholder="Enter your first name">
+            <small id="firstNameError" class="error"></small>
+
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" placeholder="Enter your last name">
+            <small id="lastNameError" class="error"></small>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="example@gmail.com">
+            <small id="emailError" class="error"></small>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter password">
+            <small id="passwordError" class="error"></small>
+
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword" placeholder="Re-enter password">
+            <small id="confirmPasswordError" class="error"></small>
+
+            <label>Gender</label>
+
+            <div class="radio-group">
+
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+            </div>
+
+            <small id="genderError" class="error"></small>
+
+            <label for="department">Doctor's Department</label>
+
+            <select id="department">
+                <option value="">-- Select Department --</option>
+                <option value="Cardiology">Cardiology</option>
+                <option value="Neurology">Neurology</option>
+                <option value="Dermatology">Dermatology</option>
+                <option value="Pediatrics">Pediatrics</option>
+                <option value="Orthopedics">Orthopedics</option>
+            </select>
+
+            <small id="departmentError" class="error"></small>
+
+            <label>Preferred Service</label>
+
+            <div class="checkbox-group">
+
+                <input type="checkbox" id="consultation" name="service" value="Consultation">
+                <label for="consultation">Consultation</label>
+
+                <input type="checkbox" id="checkup" name="service" value="Checkup">
+                <label for="checkup">Checkup</label>
+
+                <input type="checkbox" id="vaccination" name="service" value="Vaccination">
+                <label for="vaccination">Vaccination</label>
+
+                <input type="checkbox" id="surgery" name="service" value="Surgery">
+                <label for="surgery">Surgery</label>
+
+            </div>
+
+            <small id="serviceError" class="error"></small>
+
+            <label for="healthDescription">Health Description</label>
+
+            <textarea id="healthDescription" rows="4"
+                placeholder="Briefly describe your health condition (min 20 characters)"></textarea>
+
+            <small id="healthDescriptionError" class="error"></small>
+
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </div>
+
+    <script src="script1.js"></script>
+
+</body>
+
+</html>
